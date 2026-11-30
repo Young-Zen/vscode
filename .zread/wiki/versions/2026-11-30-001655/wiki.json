@@ -1,0 +1,227 @@
+{
+  "id": "2026-11-30-001655",
+  "generated_at": "2026-11-29T16:16:55.5650486Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-lan-code-oss-yu-visual-studio-code-de-ding-wei-yu-jie-zhi",
+      "title": "项目概览：Code - OSS 与 Visual Studio Code 的定位与价值",
+      "file": "1-xiang-mu-gai-lan-code-oss-yu-visual-studio-code-de-ding-wei-yu-jie-zhi.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi-huan-jing-zhun-bei-pnpm-yi-lai-an-zhuang-yu-shou-ci-gou-jian-yun-xing",
+      "title": "快速开始：环境准备、pnpm 依赖安装与首次构建运行",
+      "file": "2-kuai-su-kai-shi-huan-jing-zhun-bei-pnpm-yi-lai-an-zhuang-yu-shou-ci-gou-jian-yun-xing.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-kai-fa-gong-zuo-liu-watch-bian-yi-jian-shi-diao-shi-yu-bian-geng-yan-zheng-shi-jian",
+      "title": "开发工作流：watch 编译监视、调试与变更验证实践",
+      "file": "3-kai-fa-gong-zuo-liu-watch-bian-yi-jian-shi-diao-shi-yu-bian-geng-yan-zheng-shi-jian.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-gong-xian-zhi-dao-issue-fan-kui-pull-request-liu-cheng-yu-she-qu-xie-zuo-qu-dao",
+      "title": "贡献之道：Issue 反馈、Pull Request 流程与社区协作渠道",
+      "file": "4-gong-xian-zhi-dao-issue-fan-kui-pull-request-liu-cheng-yu-she-qu-xie-zuo-qu-dao.md",
+      "section": "Get Started",
+      "level": "Beginner"
+    },
+    {
+      "slug": "5-fen-ceng-jia-gou-zong-lan-base-platform-editor-workbench-code-server-yu-sessions",
+      "title": "分层架构总览：base、platform、editor、workbench、code、server 与 sessions",
+      "file": "5-fen-ceng-jia-gou-zong-lan-base-platform-editor-workbench-code-server-yu-sessions.md",
+      "section": "Deep Dive",
+      "group": "架构设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-mu-biao-yun-xing-huan-jing-hua-fen-common-browser-node-yu-electron-mu-lu-yue-ding",
+      "title": "目标运行环境划分：common、browser、node 与 electron-* 目录约定",
+      "file": "6-mu-biao-yun-xing-huan-jing-hua-fen-common-browser-node-yu-electron-mu-lu-yue-ding.md",
+      "section": "Deep Dive",
+      "group": "架构设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-yi-lai-zhu-ru-ti-xi-zhuang-shi-qi-gou-zao-zhu-ru-yu-dan-li-fu-wu-zhu-ce",
+      "title": "依赖注入体系：装饰器构造注入与单例服务注册",
+      "file": "7-yi-lai-zhu-ru-ti-xi-zhuang-shi-qi-gou-zao-zhu-ru-yu-dan-li-fu-wu-zhu-ce.md",
+      "section": "Deep Dive",
+      "group": "架构设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-gong-neng-gong-xian-mo-xing-workbench-contrib-yu-zhu-ce-biao-kuo-zhan-dian",
+      "title": "功能贡献模型：workbench/contrib 与注册表扩展点",
+      "file": "8-gong-neng-gong-xian-mo-xing-workbench-contrib-yu-zhu-ce-biao-kuo-zhan-dian.md",
+      "section": "Deep Dive",
+      "group": "架构设计",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "9-base-ceng-ji-chu-gong-ju-ku-disposable-sheng-ming-zhou-qi-yu-shi-jian-mo-xing",
+      "title": "base 层：基础工具库、Disposable 生命周期与事件模型",
+      "file": "9-base-ceng-ji-chu-gong-ju-ku-disposable-sheng-ming-zhou-qi-yu-shi-jian-mo-xing.md",
+      "section": "Deep Dive",
+      "group": "核心模块剖析",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-platform-ceng-ping-tai-fu-wu-quan-jing-yu-ipc-tong-xin-ji-chu-she-shi",
+      "title": "platform 层：平台服务全景与 IPC 通信基础设施",
+      "file": "10-platform-ceng-ping-tai-fu-wu-quan-jing-yu-ipc-tong-xin-ji-chu-she-shi.md",
+      "section": "Deep Dive",
+      "group": "核心模块剖析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "11-editor-ceng-monaco-bian-ji-qi-nei-he-yu-du-li-fa-xing-ban-gou-jian",
+      "title": "editor 层：Monaco 编辑器内核与独立发行版构建",
+      "file": "11-editor-ceng-monaco-bian-ji-qi-nei-he-yu-du-li-fa-xing-ban-gou-jian.md",
+      "section": "Deep Dive",
+      "group": "核心模块剖析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-workbench-ui-kuang-jia-bu-ju-ti-xi-bu-jian-yu-shi-tu-zu-jian",
+      "title": "workbench UI 框架：布局体系、部件与视图组件",
+      "file": "12-workbench-ui-kuang-jia-bu-ju-ti-xi-bu-jian-yu-shi-tu-zu-jian.md",
+      "section": "Deep Dive",
+      "group": "核心模块剖析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "13-sessions-ceng-agent-hui-hua-chuang-kou-yu-yi-dong-duan-dai-ma-bian-jie",
+      "title": "sessions 层：Agent 会话窗口与移动端代码边界",
+      "file": "13-sessions-ceng-agent-hui-hua-chuang-kou-yu-yi-dong-duan-dai-ma-bian-jie.md",
+      "section": "Deep Dive",
+      "group": "核心模块剖析",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-kuo-zhan-api-qi-yue-vscode-d-ts-wen-ding-api-yu-ti-an-ji-zhi",
+      "title": "扩展 API 契约：vscode.d.ts 稳定 API 与提案机制",
+      "file": "14-kuo-zhan-api-qi-yue-vscode-d-ts-wen-ding-api-yu-ti-an-ji-zhi.md",
+      "section": "Deep Dive",
+      "group": "扩展系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-kuo-zhan-su-zhu-jia-gou-mainthread-yu-exthost-de-rpc-tong-dao-mo-shi",
+      "title": "扩展宿主架构：mainThread 与 extHost 的 RPC 通道模式",
+      "file": "15-kuo-zhan-su-zhu-jia-gou-mainthread-yu-exthost-de-rpc-tong-dao-mo-shi.md",
+      "section": "Deep Dive",
+      "group": "扩展系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-nei-zhi-kuo-zhan-jie-pou-yu-fa-gao-liang-yu-yan-te-xing-yu-zhu-ti-de-mu-lu-jie-gou",
+      "title": "内置扩展解剖：语法高亮、语言特性与主题的目录结构",
+      "file": "16-nei-zhi-kuo-zhan-jie-pou-yu-fa-gao-liang-yu-yan-te-xing-yu-zhu-ti-de-mu-lu-jie-gou.md",
+      "section": "Deep Dive",
+      "group": "扩展系统",
+      "level": "Beginner"
+    },
+    {
+      "slug": "17-ti-an-api-kai-fa-shi-zhan-cong-ti-an-wen-jian-sheng-ming-dao-shi-xian-yu-api-ce-shi",
+      "title": "提案 API 开发实战：从提案文件声明到实现与 API 测试",
+      "file": "17-ti-an-api-kai-fa-shi-zhan-cong-ti-an-wen-jian-sheng-ming-dao-shi-xian-yu-api-ce-shi.md",
+      "section": "Deep Dive",
+      "group": "扩展系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-gou-jian-xi-tong-jie-xi-gulp-ren-wu-guan-dao-yu-he-xin-bian-yi-liu-cheng",
+      "title": "构建系统解析：gulp 任务管道与核心编译流程",
+      "file": "18-gou-jian-xi-tong-jie-xi-gulp-ren-wu-guan-dao-yu-he-xin-bian-yi-liu-cheng.md",
+      "section": "Deep Dive",
+      "group": "构建与工具链",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-xin-dai-gou-jian-build-fast-rspack-vite-yu-yi-dong-duan-da-bao",
+      "title": "新一代构建：build-fast、Rspack/Vite 与移动端打包",
+      "file": "19-xin-dai-gou-jian-build-fast-rspack-vite-yu-yi-dong-duan-da-bao.md",
+      "section": "Deep Dive",
+      "group": "构建与工具链",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-dai-ma-zhi-liang-shou-hu-zi-ding-yi-eslint-gui-ze-yu-fen-ceng-yi-lai-jian-cha-qi",
+      "title": "代码质量守护：自定义 ESLint 规则与分层依赖检查器",
+      "file": "20-dai-ma-zhi-liang-shou-hu-zi-ding-yi-eslint-gui-ze-yu-fen-ceng-yi-lai-jian-cha-qi.md",
+      "section": "Deep Dive",
+      "group": "构建与工具链",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "21-ci-cd-yu-fa-bu-liu-shui-xian-azure-pipelines-yu-duo-ping-tai-da-bao-qian-ming",
+      "title": "CI/CD 与发布流水线：Azure Pipelines 与多平台打包签名",
+      "file": "21-ci-cd-yu-fa-bu-liu-shui-xian-azure-pipelines-yu-duo-ping-tai-da-bao-qian-ming.md",
+      "section": "Deep Dive",
+      "group": "构建与工具链",
+      "level": "Advanced"
+    },
+    {
+      "slug": "22-rust-zu-jian-jie-xi-vs-code-cli-yu-yuan-cheng-sui-dao-shi-xian",
+      "title": "Rust 组件解析：VS Code CLI 与远程隧道实现",
+      "file": "22-rust-zu-jian-jie-xi-vs-code-cli-yu-yuan-cheng-sui-dao-shi-xian.md",
+      "section": "Deep Dive",
+      "group": "构建与工具链",
+      "level": "Advanced"
+    },
+    {
+      "slug": "23-ce-shi-ti-xi-quan-jing-dan-yuan-ji-cheng-mou-yan-yu-fa-bu-jian-quan-xing-ce-shi",
+      "title": "测试体系全景：单元、集成、冒烟与发布健全性测试",
+      "file": "23-ce-shi-ti-xi-quan-jing-dan-yuan-ji-cheng-mou-yan-yu-fa-bu-jian-quan-xing-ce-shi.md",
+      "section": "Deep Dive",
+      "group": "测试体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "24-bian-xie-dan-yuan-ce-shi-mocha-yong-li-zu-zhi-yu-disposable-xie-lou-fang-hu",
+      "title": "编写单元测试：mocha 用例组织与 Disposable 泄漏防护",
+      "file": "24-bian-xie-dan-yuan-ce-shi-mocha-yong-li-zu-zhi-yu-disposable-xie-lou-fang-hu.md",
+      "section": "Deep Dive",
+      "group": "测试体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-ui-zi-dong-hua-ce-shi-playwright-mou-yan-ce-shi-yu-zu-jian-jia-ju",
+      "title": "UI 自动化测试：Playwright 冒烟测试与组件夹具",
+      "file": "25-ui-zi-dong-hua-ce-shi-playwright-mou-yan-ce-shi-yu-zu-jian-jia-ju.md",
+      "section": "Deep Dive",
+      "group": "测试体系",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-guo-ji-hua-yu-ben-di-hua-nls-ji-zhi-yu-yu-yan-bao-ti-xi",
+      "title": "国际化与本地化：nls 机制与语言包体系",
+      "file": "26-guo-ji-hua-yu-ben-di-hua-nls-ji-zhi-yu-yu-yan-bao-ti-xi.md",
+      "section": "Deep Dive",
+      "group": "进阶专题",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "27-jin-cheng-mo-xing-yu-ipc-electron-zhu-jin-cheng-shi-yong-jin-cheng-yu-gong-xiang-jin-cheng",
+      "title": "进程模型与 IPC：Electron 主进程、实用进程与共享进程",
+      "file": "27-jin-cheng-mo-xing-yu-ipc-electron-zhu-jin-cheng-shi-yong-jin-cheng-yu-gong-xiang-jin-cheng.md",
+      "section": "Deep Dive",
+      "group": "进阶专题",
+      "level": "Advanced"
+    },
+    {
+      "slug": "28-yuan-cheng-kai-fa-jia-gou-server-ceng-yu-remote-yun-xing-shi",
+      "title": "远程开发架构：server 层与 remote 运行时",
+      "file": "28-yuan-cheng-kai-fa-jia-gou-server-ceng-yu-remote-yun-xing-shi.md",
+      "section": "Deep Dive",
+      "group": "进阶专题",
+      "level": "Advanced"
+    }
+  ]
+}
